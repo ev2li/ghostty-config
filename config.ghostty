@@ -36,5 +36,9 @@ term = xterm-256color
 background-opacity-cells = true
 # 选中自动复制到系统剪贴板（Cmd+V/Ctrl+V 可直接粘贴）
 copy-on-select = clipboard
-# 可选：复制时自动去掉行尾空格
+# 可选：复制时自动去掉行尾空格 
 clipboard-trim-trailing-spaces = true
+# 终端行为
+focus-follows-mouse = true
+mouse-scroll-multiplier = 2
+link-url = true
